@@ -1,0 +1,10 @@
+[package]
+name = "laravel-parity-benchmark"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+laravel-rust = { git = "https://github.com/laravel/rust-framework", rev = "8e5cd9b7918d1bc53e1bda85065f3d4a66903118", default-features = false, features = ["database-sqlite"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "=1.54.1", features = ["macros", "rt-multi-thread"] }
